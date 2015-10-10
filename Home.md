@@ -1,1 +1,1 @@
-Welcome to the hiver wiki!用这东西写笔记是不是很牛逼
+Welcome to the hiver wiki!
