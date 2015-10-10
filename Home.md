@@ -1,1 +1,3 @@
-Welcome to the hiver wiki!
+```
+window.alert(1);
+```
